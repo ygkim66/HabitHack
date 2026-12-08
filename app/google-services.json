@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "545881867303",
+    "project_id": "habithacker-28ec4",
+    "storage_bucket": "habithacker-28ec4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:545881867303:android:412c6b3fa6474e30abfa02",
+        "android_client_info": {
+          "package_name": "com.example.habithack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDX3vOgjW1KO1R4gRC9xptW0VfaWBoVVp0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
